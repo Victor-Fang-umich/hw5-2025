@@ -62,12 +62,12 @@ document.querySelector("#skip").addEventListener("click", function() {
 // Mute & Unmute
 document.querySelector("#mute").addEventListener("click", function() {
 	if (video.muted == false){
-		console.log("It is muted now.");
+		console.log("It is muted now");
         video.muted = true;
 		document.querySelector("#mute").innerHTML = "Unmute";
     }
     else if (video.muted == true){
-		console.log("It is unmuted now.");
+		console.log("It is unmuted now");
         video.muted = false;
 		document.querySelector("#mute").innerHTML = "Mute";
     }
@@ -91,5 +91,5 @@ document.querySelector("#vintage").addEventListener("click", function() {
 // Original
 document.querySelector("#orig").addEventListener("click", function() {
 	video.classList.remove('oldSchool');
-	console.log("Changed the style to original.");
+	console.log("Changed the style to the original");
 });
