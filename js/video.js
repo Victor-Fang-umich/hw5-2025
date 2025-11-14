@@ -5,7 +5,7 @@ var video;
 window.addEventListener("load", function() {	
 	console.log("Good job opening the window")
 
-	video = this.document.querySelector("#player1")
+	video = document.querySelector("#player1")
 	
 	video.autoplay = false;
 	console.log("auto play is set to " + video.autoplay)
@@ -72,6 +72,7 @@ document.querySelector("#mute").addEventListener("click", function() {
 		document.querySelector("#mute").innerHTML = "Mute";
     }
 });
+
 
 // Define Slider
 var slider = document.querySelector("#slider")
